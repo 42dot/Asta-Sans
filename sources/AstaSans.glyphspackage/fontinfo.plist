@@ -23325,6 +23325,16 @@ value = "Normal figure";
 tag = ss01;
 },
 {
+code = "sub ellipsis by ellipsis.ss02;";
+labels = (
+{
+language = dflt;
+value = "Baseline ellipsis";
+}
+);
+tag = ss02;
+},
+{
 automatic = 1;
 code = "sub comma-han by comma-han.vert;
 sub period-han by period-han.vert;
